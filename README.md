@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm choujay44
 
-<!--
-**choujay44/choujay44** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm interested in web development and building useful, approachable interfaces.
 
-Here are some ideas to get you started:
+## Current focus
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- HTML, CSS, and JavaScript fundamentals.
+- React, TypeScript, and Next.js application patterns.
+- Accessible components and responsive layouts.
+
+## Projects I'm exploring
+
+| Area | My fork | Original project |
+| --- | --- | --- |
+| Browser fundamentals | [learning-area](https://github.com/choujay44/learning-area) | [MDN Learning Area](https://github.com/mdn/learning-area) |
+| Application patterns | [next-learn](https://github.com/choujay44/next-learn) | [Next.js Learn](https://github.com/vercel/next-learn) |
+| UI components | [shadcn-ui](https://github.com/choujay44/shadcn-ui) | [shadcn/ui](https://github.com/shadcn-ui/ui) |
+
+These repositories are forks of open-source projects. Their original authorship
+and licenses are preserved.
