@@ -16,12 +16,12 @@ your browser, with JSON import/export for moving them between devices.
 
 ### [Resilient JSON Client](https://github.com/lonnie33/resilient-json-client)
 
-A small Node.js client for fetching JSON. It retries temporary failures and
-handles timeouts and cancelled requests, without extra packages. Includes tests
-and a local server demo.
+A Node.js client for fetching JSON with bounded retries, response-size limits,
+timeouts, and cancellation. Includes retry diagnostics, failure tests, and a
+local server demo.
 
 ### [Engineering Review Casebook](https://github.com/lonnie33/engineering-review-casebook)
 
-Three code review examples: pagination, money calculations, and concurrency.
-Each has a buggy version, notes on the problem, a fix, and tests that show the
-difference.
+Four code review examples: pagination, money calculations, concurrency, and
+sharing in-flight work. Each has a buggy version, notes on the problem, a fix,
+and tests that show the difference.
